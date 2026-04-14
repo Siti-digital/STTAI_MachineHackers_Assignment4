@@ -1,7 +1,10 @@
 streamlit
 pandas
+numpy
 scikit-learn
+scipy
 optuna
-jupyter
-matplotlib
 trackio
+matplotlib
+jupyter
+nbformat
