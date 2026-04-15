@@ -1,11 +1,16 @@
 ---
-title: Urbannest Rent Predictor
-emoji: 🐢
+title: UrbanNest Rent Predictor
+emoji: 🏠
 colorFrom: blue
-colorTo: red
+colorTo: indigo
 sdk: docker
+app_port: 8501
 pinned: false
-short_description: sttai assignment 4 - machine hackers,  Urban rent predict
+license: mit
 ---
+
+# UrbanNest Analytics — Rent Prediction Pipeline
+
+🔗 **Live Demo:** https://huggingface.co/spaces/Siti-digital/urbannest-rent-predictor
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
